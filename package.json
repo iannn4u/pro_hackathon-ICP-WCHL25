@@ -15,7 +15,5 @@
   "workspaces": [
     "src/pro_hackathon_frontend"
   ],
-  "dependencies": {
-    "vue-router": "^4.5.1"
-  }
+  "dependencies": {}
 }
